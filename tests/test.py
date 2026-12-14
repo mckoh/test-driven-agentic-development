@@ -68,7 +68,7 @@ class TestOne(TestCase):
         cost = shippment_costs(total, self.weight)
         self.assertEqual(cost, total)
 
-if __nama__ == "__main__":
+if __name__ == "__main__":
     loader = TestLoader()
     test_classes = [TestHeavy, TestLight, TestOne]
     for case in test_classes:
