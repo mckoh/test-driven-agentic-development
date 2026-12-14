@@ -21,7 +21,7 @@
   },
 
   "model": "ollama/devstral-opencode",
-  "small_model": "ollama/devstral-opencode",
+  "small_model": "ollama/qwen-opencode",
 
   "agent": {
     "plan": {
